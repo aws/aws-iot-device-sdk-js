@@ -1,0 +1,5 @@
+# Code owners for aws-iot-device-sdk-js.
+# See https://docs.github.com/articles/about-code-owners
+#
+# Owned by the AWS Common Runtime (CRT) team.
+* @aws/sync-team-aws-sdks-common-runtime
