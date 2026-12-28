@@ -741,7 +741,7 @@ describe( "device class unit tests", function() {
          assert.equal(mqttSave.firstCall.args[1].username, metricPrefix + pjson.version);
       });
    });
-   describe( "device does not passes default username when metics is disabled", function(){
+   describe( "device does not passes default username when metrics is disabled", function(){
       it("does not throw an exception", function(){
          assert.doesNotThrow( function( err ) {
             var device = deviceModule( {
@@ -794,7 +794,7 @@ describe( "device class unit tests", function() {
          assert.equal(mqttSave.firstCall.args[1].username, 'dummy-user-name' + metricPrefix + pjson.version);
       });
    });
-   describe( "Username will be overriden if customer disable metrics but provide username ", function(){
+   describe( "Username will be overridden if customer disable metrics but provide username ", function(){
       it("does not throw an exception", function(){
          assert.doesNotThrow( function( err ) {
             var device = deviceModule( {

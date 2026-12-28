@@ -502,7 +502,7 @@ function installHandler(job) {
 
 
 //
-// Private function to handle gracefull shutdown operation
+// Private function to handle graceful shutdown operation
 //
 function shutdownHandler(job) {
    // Change status to IN_PROGRESS

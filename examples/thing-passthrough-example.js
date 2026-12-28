@@ -143,7 +143,7 @@ function processTest(args) {
       if (expectedClientToken === clientToken) {
          console.log('got \'' + stat + '\' status on: ' + thingName);
       } else {
-         console.log('(status) client token mismtach on: ' + thingName);
+         console.log('(status) client token mismatch on: ' + thingName);
       }
 
       if (args.testMode === 2) {
@@ -180,7 +180,7 @@ function processTest(args) {
       if (expectedClientToken === clientToken) {
          console.log('timeout on: ' + thingName);
       } else {
-         console.log('(timeout) client token mismtach on: ' + thingName);
+         console.log('(timeout) client token mismatch on: ' + thingName);
       }
 
       if (args.testMode === 2) {

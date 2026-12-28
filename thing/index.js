@@ -259,7 +259,7 @@ function ThingShadowsClient(deviceOptions, thingShadowOptions) {
       //
       // only accepted/rejected messages past this point
       // ===============================================
-      // If this is an unkown clientToken (e.g., it doesn't have a corresponding
+      // If this is an unknown clientToken (e.g., it doesn't have a corresponding
       // client token property, the shadow has been modified by another client.
       // If it's an update/accepted or delete/accepted, update the shadow and
       // notify the client.

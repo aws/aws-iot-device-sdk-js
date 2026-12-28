@@ -73,7 +73,7 @@ const shadows = AWSIoTData.thingShadow({
    //
    debug: true,
    //
-   // IMPORTANT: the AWS access key ID, secret key, and sesion token must be 
+   // IMPORTANT: the AWS access key ID, secret key, and session token must be 
    // initialized with empty strings.
    //
    accessKeyId: '',

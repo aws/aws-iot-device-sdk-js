@@ -1382,7 +1382,7 @@ will only allow one connection per client ID.  Many of the example programs
 run as two processes which communicate with one another.  If you don't
 specify a client ID, the example programs will generate random client IDs,
 but if you are using a [JSON configuration file](#configurationFile), you'll
-need to explictly specify client IDs for both programs using the '-i' command
+need to explicitly specify client IDs for both programs using the '-i' command
 line option.
 * _Invalid NPM Version_:  To run the browserize.sh script which prepares the browser example applications, you'll need to use npm version 3.  This is because browserize.sh expects package dependencies to be handled using the npm version 3 strategy, which is [different than the strategy used in npm version 2](https://docs.npmjs.com/how-npm-works/npm3).  If you're having trouble running the browser application examples, make sure that you're using npm version 3.  You can check your npm version with `npm -v`.
 

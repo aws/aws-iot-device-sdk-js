@@ -174,7 +174,7 @@ module.exports = function(description, args, processFunction, argumentHelp) {
       }
       //
       // When using a JSON configuration document from the AWS Console, allow
-      // the client ID to be overriden by the command line option for client ID.
+      // the client ID to be overridden by the command line option for client ID.
       // This is required to run the example programs from a JSON configuration
       // document, since both instances must use different client IDs.
       //
